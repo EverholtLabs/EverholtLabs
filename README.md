@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://labs.builtbyeverholt.com/"><img src="https://raw.githubusercontent.com/EverholtLabs/EverholtLabs/main/flame-study.png" alt="Everholt Labs" width="300"></a>
+  <a href="https://labs.builtbyeverholt.com/"><img src="https://repository-images.githubusercontent.com/1511697380/b33ad887-2555-4dc2-8bde-40bfc157ddf2" alt="Everholt Labs" width="100%"></a>
 </p>
 
 I'm **Tristan Everholt**, based in Vancouver, Washington. I build websites and tools for online communities. Most of my ideas start with a question I've heard a few too many times as a guild leader.

@@ -1,4 +1,6 @@
-# Everholt Labs
+<p align="center">
+  <a href="https://labs.builtbyeverholt.com/"><img src="https://raw.githubusercontent.com/EverholtLabs/EverholtLabs/main/flame-study.png" alt="Everholt Labs" width="300"></a>
+</p>
 
 I'm **Tristan Everholt**, based in Vancouver, Washington. I build websites and tools for online communities. Most of my ideas start with a question I've heard a few too many times as a guild leader.
 

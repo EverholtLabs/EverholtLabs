@@ -1,16 +1,21 @@
-## Hi there 👋
+# Everholt Labs
 
-<!--
-**EverholtLabs/EverholtLabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Tristan Everholt**, based in Vancouver, Washington. I build websites and tools for online communities. Most of my ideas start with a question I've heard a few too many times as a guild leader.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [The Anti Drama Society](https://tads.builtbyeverholt.com/) · Live and evolving
+
+How do you help hundreds of guild members find their way around? I built an interactive Guild Hall for the World of Warcraft community I founded in 2013. Members can explore Membership Pathways, check the Guild Quest Log, and head to the War Room to plan a raid.
+
+### [Built by Everholt](https://builtbyeverholt.com/) · Live
+
+The home base for my projects and writing. I share what I've learned about improving everyday workflows, leading communities, and figuring out which problems are worth building a tool for.
+
+### [Everholt Labs](https://labs.builtbyeverholt.com/) · Live
+
+My workshop for testing website layouts, interactive features, and automation ideas. The Guild Hall is one place where those experiments turn into tools people use.
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/tristaneverholt/) · [Medium](https://medium.com/@BuiltByEverholt)

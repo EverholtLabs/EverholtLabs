@@ -10,7 +10,7 @@ I'm **Tristan Everholt**, based in Vancouver, Washington. I build websites and t
 
 How do you help hundreds of guild members find their way around? I built an interactive Guild Hall for the World of Warcraft community I founded in 2013. Members can explore Membership Pathways, check the Guild Quest Log, and head to the War Room to plan a raid.
 
-### Witcraft · In development
+### [Witcraft](https://labs.builtbyeverholt.com/witcraft/) · In development
 
 How many ways can you say “grats” before you start repeating yourself? I’m building a World of Warcraft add-on in Lua that suggests replies in different character voices. Players can pick a personality, edit the message, and send it to guild chat or whisper it to a friend.
 

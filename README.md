@@ -6,9 +6,9 @@ I'm **Tristan Everholt**, based in Vancouver, Washington. I build websites and t
 
 ## Featured projects
 
-### [The Anti Drama Society](https://tads.builtbyeverholt.com/) · Live and evolving
+### [The Guild Hall — The Anti Drama Society](https://tads.builtbyeverholt.com/) · Flagship project · Live and evolving
 
-How do you help hundreds of guild members find their way around? I built an interactive Guild Hall for the World of Warcraft community I founded in 2013. Members can explore Membership Pathways, check the Guild Quest Log, and head to the War Room to plan a raid.
+How do you help a growing online community find its way around? I built an interactive, modular community management platform for the World of Warcraft guild I founded in 2013. The Guild Hall brings together membership development, event coordination, quests and community engagement in one place. It continues to evolve through member feedback, testing and process improvement.
 
 ### [Membership Pathways](https://labs.builtbyeverholt.com/membership-pathways/) · Live and evolving
 

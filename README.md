@@ -14,6 +14,10 @@ How do you help hundreds of guild members find their way around? I built an inte
 
 How many ways can you say “grats” before you start repeating yourself? I’m building a World of Warcraft add-on in Lua that suggests replies in different character voices. Players can pick a personality, edit the message, and send it to guild chat or whisper it to a friend.
 
+### [Pip](https://labs.builtbyeverholt.com/pip/) · Design and prototyping
+
+You’ve got an hour to play. Who else is free? I’m designing Pip, a Discord companion for The Anti Drama Society. His Guild Dungeon Finder would match guildmates who opt in for the same dungeon at the same time and introduce them once both sides agree.
+
 ### [Built by Everholt](https://builtbyeverholt.com/) · Live
 
 The home base for my projects and writing. I share what I've learned about improving everyday workflows, leading communities, and figuring out which problems are worth building a tool for.

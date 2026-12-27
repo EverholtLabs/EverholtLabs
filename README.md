@@ -30,6 +30,10 @@ The home base for my projects and writing. I share what I've learned about impro
 
 My workshop for testing website layouts, interactive features, and automation ideas. The Guild Hall is one place where those experiments turn into tools people use.
 
+## How I build
+
+I keep a record of what I expected, what actually happened and whether the fix worked. [How I Build](https://labs.builtbyeverholt.com/how-i-build/) follows that process through my projects, including the time a quiz decided a picture of a boot was the right answer.
+
 ---
 
 [LinkedIn](https://www.linkedin.com/in/tristaneverholt/) · [Medium](https://medium.com/@BuiltByEverholt)

@@ -10,6 +10,10 @@ I'm **Tristan Everholt**, based in Vancouver, Washington. I build websites and t
 
 How do you help a growing online community find its way around? I built an interactive, modular community management platform for the World of Warcraft guild I founded in 2013. The Guild Hall brings together membership development, event coordination, quests and community engagement in one place. It continues to evolve through member feedback, testing and process improvement.
 
+### [Inventory Operations Analytics](https://github.com/EverholtLabs/Inventory-Operations-Analytics) · Active development
+
+Two shelves, 72 items each. Why did one take ten minutes longer? I built an Excel model for a fictional art supply shop to see how much time goes into counting, reviewing discrepancies, paperwork and waiting. [Try the interactive example and read the development journal](https://labs.builtbyeverholt.com/inventory-operations-analytics/).
+
 ### [Membership Pathways](https://labs.builtbyeverholt.com/membership-pathways/) · Live and evolving
 
 How do you grow in a guild if you have no desire to run it? I built three illustrated passports for The Anti Drama Society. Members can welcome newcomers, explore Azeroth or pass along a skill. The [development journal](https://labs.builtbyeverholt.com/membership-pathways/#journal) follows the project from the first rank diagrams to the live passports.

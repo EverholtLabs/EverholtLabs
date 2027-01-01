@@ -22,9 +22,9 @@ How do you grow in a guild if you have no desire to run it? I built three illust
 
 How many ways can you say “grats” before you start repeating yourself? I’m building a World of Warcraft add-on in Lua that suggests replies in different character voices. Players can pick a personality, edit the message, and send it to guild chat or whisper it to a friend.
 
-### [Pip](https://labs.builtbyeverholt.com/pip/) · Design and prototyping
+### [Harold the Herald](https://labs.builtbyeverholt.com/pip/) · Design and prototyping
 
-You’ve got an hour to play. Who else is free? I’m designing Pip, a Discord companion for The Anti Drama Society. His Guild Dungeon Finder would match guildmates who opt in for the same dungeon at the same time and introduce them once both sides agree.
+You’ve got an hour to play. Who else is free? I’m designing Harold the Herald, a Discord companion for The Anti Drama Society. His Guild Dungeon Finder would match guildmates who opt in for the same dungeon at the same time and introduce them once both sides agree.
 
 ### [Built by Everholt](https://builtbyeverholt.com/) · Live
 

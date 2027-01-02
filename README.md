@@ -2,44 +2,36 @@
   <a href="https://labs.builtbyeverholt.com/"><img src="https://repository-images.githubusercontent.com/1511697380/b33ad887-2555-4dc2-8bde-40bfc157ddf2" alt="Everholt Labs" width="100%"></a>
 </p>
 
-I'm **Tristan Everholt**, based in Vancouver, Washington. I build websites and tools for online communities. Most of my ideas start with a question I've heard a few too many times as a guild leader.
+# Tristan Everholt
 
-## Featured projects
+**Operations analysis · Process improvement · Software development**
 
-### [The Guild Hall — The Anti Drama Society](https://tads.builtbyeverholt.com/) · Flagship project · Live and evolving
+I build tools that help people see where time goes, decide what to do next, and catch mistakes before they cause more work. I run Everholt Labs in Vancouver, Washington.
 
-How do you help a growing online community find its way around? I built an interactive, modular community management platform for the World of Warcraft guild I founded in 2013. The Guild Hall brings together membership development, event coordination, quests and community engagement in one place. It continues to evolve through member feedback, testing and process improvement.
+[LinkedIn](https://www.linkedin.com/in/tristaneverholt/) · [How I build](https://labs.builtbyeverholt.com/how-i-build/) · [More projects at Everholt Labs](https://labs.builtbyeverholt.com/)
 
-### [Inventory Operations Analytics](https://github.com/EverholtLabs/Inventory-Operations-Analytics) · Active development
+## Selected work
 
-Two shelves, 72 items each. Why did one take ten minutes longer? I built an Excel model for a fictional art supply shop to see how much time goes into counting, reviewing discrepancies, paperwork and waiting. [Try the interactive example and read the development journal](https://labs.builtbyeverholt.com/inventory-operations-analytics/).
+### [Inventory Operations Analytics](https://github.com/EverholtLabs/Inventory-Operations-Analytics)
 
-### [Membership Pathways](https://labs.builtbyeverholt.com/membership-pathways/) · Live and evolving
+**Two shelves took 12 minutes each to count. One took 10 minutes longer to finish.** I built an Excel model that separates counting, review, paperwork and waiting. In this fictional example, eight extra minutes went to discrepancy review and two went to waiting.
 
-How do you grow in a guild if you have no desire to run it? I built three illustrated passports for The Anti Drama Society. Members can welcome newcomers, explore Azeroth or pass along a skill. The [development journal](https://labs.builtbyeverholt.com/membership-pathways/#journal) follows the project from the first rank diagrams to the live passports.
+I used Python to generate the workbook and test its formulas and starting values. Try changing the review time and watch what happens to throughput. The next question is how many errors a shorter review would catch.
 
-### [Witcraft](https://labs.builtbyeverholt.com/witcraft/) · In development
+[Try the interactive model](https://labs.builtbyeverholt.com/inventory-operations-analytics/) · [Explore the workbook, code and tests](https://github.com/EverholtLabs/Inventory-Operations-Analytics)
 
-How many ways can you say “grats” before you start repeating yourself? I’m building a World of Warcraft add-on in Lua that suggests replies in different character voices. Players can pick a personality, edit the message, and send it to guild chat or whisper it to a friend.
+### [Membership Pathways](https://labs.builtbyeverholt.com/membership-pathways/)
 
-### [Harold the Herald](https://labs.builtbyeverholt.com/pip/) · Design and prototyping
+**How do you grow in a community if you have no interest in running it?** As a guild leader, I built three illustrated passports for [The Anti Drama Society’s Guild Hall](https://tads.builtbyeverholt.com/). Members can welcome newcomers, organize adventures or pass along a skill.
 
-You’ve got an hour to play. Who else is free? I’m designing Harold the Herald, a Discord companion for The Anti Drama Society. His Guild Dungeon Finder would match guildmates who opt in for the same dungeon at the same time and introduce them once both sides agree.
+I designed a shared first rank so members can explore all three paths without repeating the same work. Later ranks have their own requirements and officer sign-off. I checked the progression rules with a fictional member who advanced in one path while keeping the other two open.
 
-### [Built by Everholt](https://builtbyeverholt.com/) · Live
+[See how the design evolved](https://labs.builtbyeverholt.com/membership-pathways/#journal)
 
-The home base for my projects and writing. I share what I've learned about improving everyday workflows, leading communities, and figuring out which problems are worth building a tool for.
+### [Witcraft](https://labs.builtbyeverholt.com/witcraft/)
 
-### [Everholt Labs](https://labs.builtbyeverholt.com/) · Live
+**What happens if you switch targets halfway through writing a message?** I'm building a World of Warcraft add-on in Lua that suggests replies and leaves the player in control of editing and sending them.
 
-My workshop for testing website layouts, interactive features, and automation ideas. The Guild Hall is one place where those experiments turn into tools people use.
+I use a browser prototype to try layouts, then check behavior in the game client. The public journal shows both kinds of tests and how they shaped the interface. In-game testing is ongoing.
 
-[Everholt Labs on LinkedIn](https://www.linkedin.com/company/everholtlabs/)
-
-## How I build
-
-I keep a record of what I expected, what actually happened and whether the fix worked. [How I Build](https://labs.builtbyeverholt.com/how-i-build/) follows that process through my projects, including the time a quiz decided a picture of a boot was the right answer.
-
----
-
-[LinkedIn](https://www.linkedin.com/in/tristaneverholt/) · [Medium](https://medium.com/@BuiltByEverholt)
+[Explore the interface and try a draft](https://labs.builtbyeverholt.com/witcraft/)
